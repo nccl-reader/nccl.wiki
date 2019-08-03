@@ -2,4 +2,4 @@ Welcome to the nccl wiki!
 
 
 
-[ishimura](ishimura)
+[公式ドキュメント Example 日本語訳](翻訳 例)
